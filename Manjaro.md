@@ -1,4 +1,4 @@
-Aqui está o **resumo do Manjaro totalmente formatado em H1, H2 e H3**, perfeito para colocar na Wiki do GitHub:
+
 
 ---
 
@@ -99,6 +99,7 @@ Ideal para quem deseja sempre os softwares mais novos.
 * Alta personalização
 * Sistema rápido, moderno e confiável
 
----
+---  imagens 
 
-Se quiser, posso formatar também em **tabelas**, **listas comparativas** ou **texto estilo README.md**. Quer?
+
+<img width="1273" height="795" alt="image" src="https://github.com/user-attachments/assets/5aab140c-95ad-40f1-a0e7-4fb4023839b7" />
